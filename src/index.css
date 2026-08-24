@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+main{
+    background-color: rgb(0, 25, 50);
+    color: white;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 95%;
+    grid-template-rows: 10% 80% 5%;
+    justify-content: center;
+}
+main h1{
+    text-align: center;
+}
+main footer{
+    height: 10vh;
+    background-color: rgb(24, 24, 24);
+    color: white;
+    display: grid;
+    place-items: center;
+}
+section{
+    display: grid;
+    grid-template-columns: 60%;
+    grid-template-rows: 50% 40%;
+    justify-content: center;
+}
+.main-top{
+    display: grid;
+    grid-template-columns: 90%;
+    grid-template-rows: repeat(4,  40px);
+    justify-content: center;
+    align-content: space-around;
+}
+.main-top button{
+    background-color: darkslategray;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.main-top input{
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+.main-top section{
+    background-color: transparent;
+    color: white;
+    border-radius: 10px;
+}
+.main-top option{
+    color: black;
+}
